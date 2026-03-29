@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Rania Sharma 👋
+
+🎓 Branch: CSE cloud computing 
+📅 Year: 1st Year B.Tech  
+🏫 College: VIT Bhopal University  
+
+💡 Goal: I want to learn programming and build real-world projects.
 
 <!--
 **raniabytes/raniabytes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
